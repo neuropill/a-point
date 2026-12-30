@@ -169,7 +169,7 @@ body:has(#ck) #toast{bottom:auto;top:calc(66px + env(safe-area-inset-top))}
 @media(max-height:540px){.gcui .gti span,.gsoc .gti span{display:none}}
 
 /* ---- Premier écran ---- */
-.ecr{display:flex;flex-direction:column;min-height:calc(100svh - 164px - var(--cuh) - env(safe-area-inset-top));padding:0 var(--pad);max-width:1180px;margin:auto;position:relative}
+.ecr{display:flex;flex-direction:column;min-height:calc(100svh - 164px - var(--cuh) - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:0 var(--pad);max-width:1180px;margin:auto;position:relative}
 .hqb{position:relative;z-index:5;padding-top:8px}.ecr h1{font-size:clamp(28px,7.750vw,40px);letter-spacing:-.045em;line-height:1.04}#hqs{margin-top:5px;font-size:15px;line-height:1.25;color:var(--mut)}
 .neuf .hqb,.neuf .dnm,.neuf .cta{animation:rise .6s .22s var(--ease) backwards}
 .ecr.env .hqb{min-height:112px}.env h1.xl{font-size:clamp(28px,8vw,44px)}.env h1.lg{font-size:clamp(23px,6.400vw,38px);line-height:1.08}.env h1.md{font-size:clamp(20px,5.400vw,32px);line-height:1.12;letter-spacing:-.03em}.env h1.mine{color:var(--mut)}.env #hqs{font-weight:600;color:var(--fl)}.nuit .env #hqs{color:#8FAAFF}.env .cv{display:none}
@@ -233,7 +233,7 @@ video.ko{opacity:0}
 .tzp{left:50%;top:38%;width:min(92vw,54svh);height:min(92vw,54svh);transform:translate(-50%,-50%);display:none}.tzp img{width:100%;height:100%}.tzn{left:22px;right:22px;bottom:calc(26px + env(safe-area-inset-bottom));max-width:560px;margin:auto;display:none}.tzn h1{font-size:clamp(44px,12.500vw,84px);letter-spacing:-.058em;font-weight:550;line-height:.94}.tzn p{font-size:18px;color:#D8CEC1;margin:12px 0 22px}.tzn .ic{width:56px;height:56px}
 .fin1 .tzp,.fin1 .tzn{display:block}.fin1 .tzn{animation:rise .7s .25s var(--ease) backwards}.tz .tzx{top:calc(10px + env(safe-area-inset-top));right:12px;background:#0006;color:#fff;z-index:5}
 
-@media(max-height:720px) and (max-width:899px){.ecr{min-height:calc(100svh - 160px - var(--cuh))}.ecr .tb{min-height:200px}.dnm{min-height:0}.dnm p{font-size:15px}.ecr .cta{margin-top:10px}.ecr .cta .btn{min-height:54px}.ecr .cta .ic{width:54px;height:54px}}
+@media(max-height:720px) and (max-width:899px){.ecr{min-height:calc(100svh - 160px - var(--cuh) - env(safe-area-inset-bottom))}.ecr .tb{min-height:200px}.dnm{min-height:0}.dnm p{font-size:15px}.ecr .cta{margin-top:10px}.ecr .cta .btn{min-height:54px}.ecr .cta .ic{width:54px;height:54px}}
 @media(min-width:900px){
 .ecr{display:grid;grid-template:"h t" auto "n t" 1fr "c t" auto/minmax(320px,36%) 1fr;column-gap:20px;min-height:min(calc(100svh - 190px),760px);padding-top:4vh}.hqb{grid-area:h}.ecr h1{font-size:clamp(46px,4.900vw,76px);line-height:.96}#hqs{font-size:17px;margin-top:12px}.ecr.env .hqb{min-height:190px}.env h1.xl{font-size:46px;line-height:1}.env h1.lg{font-size:36px}.env h1.md{font-size:30px}.ecr .tb{grid-area:t;margin:-2.500vh calc((100vw - min(100vw,1180px))/-2 - 10px) -4vh 0;min-height:420px}.ecr .dnm{grid-area:n;align-self:end}.dnm h2{font-size:clamp(30px,3.200vw,48px)}.dnm p{font-size:18px}.ecr .cta{grid-area:c;margin-top:18px}
 .brd{grid-template-columns:repeat(4,1fr)}.cui .hs>.cd{width:210px}.cui .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.hvs{grid-template-rows:auto}.tour{grid-template-columns:1fr 1fr;column-gap:60px}.film article{width:240px}
@@ -262,7 +262,7 @@ video.ko{opacity:0}
 
 #mnd{gap:10px}#mnd span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}#mnd svg{width:22px;height:22px;flex:none}#mnd[aria-pressed=true]{background:var(--fl);color:#fff;box-shadow:none}
 /* petits iPhone : tout tient au-dessus de la barre */
-@media(max-height:590px) and (max-width:899px){.ecr{min-height:calc(100svh - 152px - var(--cuh))}.ecr .tb{min-height:150px;margin-top:2px}.hqb{padding-top:0}.ecr h1{font-size:26px}.dnm h2{font-size:26px}.dnm p{display:none}.ecr .cta{margin-top:8px}.ecr .cta .btn{min-height:48px}.ecr .cta .ic{width:48px;height:48px}}
+@media(max-height:590px) and (max-width:899px){.ecr{min-height:calc(100svh - 152px - var(--cuh) - env(safe-area-inset-bottom))}.ecr .tb{min-height:150px;margin-top:2px}.hqb{padding-top:0}.ecr h1{font-size:26px}.dnm h2{font-size:26px}.dnm p{display:none}.ecr .cta{margin-top:8px}.ecr .cta .btn{min-height:48px}.ecr .cta .ic{width:48px;height:48px}}
 @media(max-height:690px) and (max-width:899px){.emp{gap:12px}.emp img{width:min(68vw,38vh)}}
 
 /* ---- Sur ordinateur : le menu passe à gauche, il ne couvre plus rien ---- */
@@ -279,7 +279,7 @@ video.ko{opacity:0}
 /* Les sélecteurs posés sur une table photographiée restent lisibles, quelle que soit la table */
 .nuit .cui .seg{background:#1714116b}.nuit .cui .seg button:not([aria-pressed=true]){color:#F7F2EAe0}.jour .cui .seg{background:#fbf9f58c}.jour .cui .seg button:not([aria-pressed=true]){color:#17120Ce0}
 /* une cuisson attend en bas de l'écran : l'accueil se resserre pour ne pas passer dessous */
-@media(max-width:899px){body:has(#mini button) .ecr{min-height:calc(100svh - 240px - var(--cuh) - env(safe-area-inset-top))}body:has(#mini button) .ecr .tb{min-height:200px}body:has(#mini button) .sc{padding-bottom:calc(200px + env(safe-area-inset-bottom))}body:has(#mini button) .emp img{width:min(58vw,236px)}.vpo #mini{bottom:auto;top:calc(56px + env(safe-area-inset-top));left:auto;right:12px;margin:0}.vpo #mini button{width:auto;gap:9px;padding:4px 16px 4px 4px}.vpo #mini i{width:42px;height:42px;padding:3px}.vpo #mini .gr{max-width:132px}.vpo #mini b{font-size:15px;line-height:1.2}.vpo #mini small{font-size:13px}.vpo #mini time{font-size:16px}body:has(#mini button) .feed .cap,body:has(#mini button) .feed .rail{translate:0 -72px}}
+@media(max-width:899px){body:has(#mini button) .ecr{min-height:calc(100svh - 240px - var(--cuh) - env(safe-area-inset-top) - env(safe-area-inset-bottom))}body:has(#mini button) .ecr .tb{min-height:200px}body:has(#mini button) .sc{padding-bottom:calc(200px + env(safe-area-inset-bottom))}body:has(#mini button) .emp img{width:min(58vw,236px)}.vpo #mini{bottom:auto;top:calc(56px + env(safe-area-inset-top));left:auto;right:12px;margin:0}.vpo #mini button{width:auto;gap:9px;padding:4px 16px 4px 4px}.vpo #mini i{width:42px;height:42px;padding:3px}.vpo #mini .gr{max-width:132px}.vpo #mini b{font-size:15px;line-height:1.2}.vpo #mini small{font-size:13px}.vpo #mini time{font-size:16px}body:has(#mini button) .feed .cap,body:has(#mini button) .feed .rail{translate:0 -72px}}
 /* une page ouverte par-dessus une autre : celle du dessous s'efface (les pages de cuisine sont transparentes) */
 #over>.ov:not(:last-child),#over>.ov:not(:last-child) *{visibility:hidden;pointer-events:none}
 /* ce qu'une page recouvre ne se dessine plus et ne bouge plus : moins de chauffe */
@@ -288,6 +288,8 @@ video.ko{opacity:0}
 @media(max-width:899px) and (max-height:610px){body:has(#mini button) .feed .rail{translate:0 -66px;scale:.84;transform-origin:100% 100%}body:has(#mini button) .emp img{width:150px}body:has(#mini button) .emp{padding-top:0;gap:8px}}
 /* un voile sous le titre : le texte reste lisible quelle que soit la table */
 .nuit .ecr:before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;margin-left:-50vw;top:-96px;height:270px;background:linear-gradient(#0b0806b8,#0b08068a 52%,#0b080600);pointer-events:none}
+/* téléphone : le voile monte au-delà du haut de l'écran ; logo, titre, voile et pastilles ont leur propre calque (Safari iPhone laissait un trou dans le coin haut gauche de ce qui défile) */
+@media(max-width:899px){.nuit .ecr:before{top:-420px;height:594px;background:linear-gradient(#0b0806b8 324px,#0b08068a 464px,#0b080600);will-change:transform}.sc>.top>.br,.sc>.top>h1,.cul>.cuc{will-change:transform}}
 /* le même voile derrière le menu de gauche : il descend et remonte avec la page */
 #ksh{display:none}@media(min-width:1000px){.nuit #ksh{display:block;position:absolute;left:0;top:-38px;width:var(--rail);height:270px;background:linear-gradient(#0b0806b8,#0b08068a 52%,#0b080600);pointer-events:none}}
 .br{white-space:nowrap}@media(max-width:430px){.sc:has(.env) .top .bip{font-size:0;gap:0;padding:0 13px}}
